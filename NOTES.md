@@ -1,9 +1,15 @@
-Ocean Deep 1.0.0 — the first release.
+**Ocean Deep 1.1.0**
 
-- Dive from the surface to the Challenger Deep through all five ocean zones, with live depth, pressure, temperature and sunlight, landmarks, a lights-off bioluminescence mode and real sonar pings.
-- A 3D globe of the sea floor from NOAA data: drain the ocean, set the sea level to the last ice age, and see 80 places, wrecks and expeditions.
-- 287 creatures, prehistoric animals, plants, places, wrecks, expeditions and discoveries, each with original artwork and sources.
-- Labs: Pressure, Scale, Time Machine, Oldest Living, Ocean in Numbers, 15 real NOAA ocean recordings and a quiz.
-- Dive log and 24 badges, a "Creature of the day" home-screen widget, and optional live extras (off until you switch them on).
+- **274 real photos built in.** Every card opens with a photo from Wikipedia and Wikimedia Commons, with a switch to the artwork. All of them work offline, each credited with its author and licence (More › Photo credits).
+- **HD sea floor built in.** Phones that can show 8K textures get the 8192 × 4096 relief map. Draining the ocean now reveals the sea floor as sand, clay and basalt.
+- **Guided dives:** Trieste 1960, To the Titanic 1986, Where the light goes and Record-breaking divers. Each one stops at the real depths along the way.
+- **New Light Lab:** watch colours vanish with depth, then switch on a torch to bring them back.
+- **Richer graphics:** every creature is now lit and shaded, with shoals of fish, floodlight beams in the deep, a lit sea floor and plankton that flashes when you tap the dark water.
+- **Four new badges,** 28 in all.
+- **Fixes and corrections:**
+  - Screens opened from other screens now keep their place.
+  - The drain button stays in step with the sea-level slider.
+  - Several facts were corrected, including the green turtle's 2025 move to Least Concern.
+- **No add-on packs to download.** The app only goes online for the optional live earthquakes, sea temperature and update checks.
 
-Android 10 or later. Works fully offline. More at https://torusapps.com/oceandeep/
+Download `OceanDeep.apk` below, or get it from [torusapps.com/oceandeep](https://torusapps.com/oceandeep/). Android 10 or later.
