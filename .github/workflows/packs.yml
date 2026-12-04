@@ -1,0 +1,23 @@
+# Publishes the optional add-on packs held on the packs branch as the "packs-1" release.
+name: Packs
+on:
+  push:
+    branches: [packs]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  packs:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: packs
+      - name: Check the files
+        run: sha256sum -c SHA256SUMS
+      - name: Publish the packs
+        run: |
+          files=$(awk '{print $2}' SHA256SUMS)
+          if gh release view packs-1 >/dev/null 2>&1; then gh release upload packs-1 $files --clobber; else gh release create packs-1 $files --target main --title "Ocean Deep add-on packs" --notes "Optional add-on packs for Ocean Deep. The app downloads and checks these itself." --latest=false; fi
+        env:
+          GH_TOKEN: ${{ github.token }}
